@@ -139,6 +139,9 @@ InitTestScene*.unity*
 *.ogg
 *.aiff
 *.aif
+*.flac
+*.m4a
+*.wma
 
 # 3D Models
 *.fbx
@@ -156,6 +159,33 @@ InitTestScene*.unity*
 *.mov
 *.avi
 *.webm
+*.m4v
+*.wmv
+*.mpg
+*.mpeg
+
+# Other
+*.gif
+*.webp
+*.psb
+*.dds
+*.glb
+*.ma
+*.mb
+*.max
+*.c4d
+
+# Precompiled/native plugins
+**/[Aa]ssets/**/*.dll
+**/[Aa]ssets/**/*.so
+**/[Aa]ssets/**/*.dylib
+**/[Aa]ssets/**/*.aar
+
+# Never committed, never distributed
+**/[Aa]ssets/**/*.zip
+**/[Aa]ssets/**/*.7z
+**/[Aa]ssets/**/*.rar
+**/[Aa]ssets/**/*.pdf
 
 # Track meta files only for the three managed folders
 !**/[Aa]ssets/[Ee]ditor/**/*.meta
